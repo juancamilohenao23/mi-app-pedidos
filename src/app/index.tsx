@@ -8,7 +8,13 @@ export default function Index() {
 
   return (
     <ThemedView style={styles.container}>
-      <ThemedView style={styles.titulo}>Mi App de Pedidos</ThemedView>
+      <ThemedText style={styles.titulo}>
+        Mi App de Pedidos
+      </ThemedText>
+
+      <ThemedText style={styles.pedidoTitulo}>
+        Haz tu pedido
+      </ThemedText>
 
       <ThemedView style={styles.card}>
         <ThemedText style={styles.nombreProducto}>
@@ -61,7 +67,7 @@ export default function Index() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#f5f5f5",
+    backgroundColor: "#21083D",
     alignItems: "center",
     justifyContent: "center",
     padding: 20,
@@ -71,7 +77,14 @@ const styles = StyleSheet.create({
     fontSize: 24,
     fontWeight: "bold",
     marginBottom: 20,
-    color: "#333",
+    color: "#FFFFFF",
+  },
+
+  pedidoTitulo: {
+    fontSize: 20,
+    fontWeight: "bold",
+    marginBottom: 10,
+    color: "#FFFFFF",
   },
 
   card: {
@@ -89,6 +102,7 @@ const styles = StyleSheet.create({
     fontSize: 18,
     fontWeight: "600",
     marginBottom: 5,
+    color: "#21083D",
   },
 
   precio: {
@@ -120,6 +134,7 @@ const styles = StyleSheet.create({
     fontSize: 18,
     fontWeight: "bold",
     marginHorizontal: 10,
+    color: "#21083D",
   },
 
   // Estilos del resumen - Paso 2.3
@@ -129,7 +144,7 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     width: "100%",
     borderWidth: 1,
-    borderColor: "#2e7d32",
+    borderColor: "#FFFFFF",
     borderStyle: "dashed",
   },
 
@@ -137,10 +152,12 @@ const styles = StyleSheet.create({
     fontSize: 18,
     fontWeight: "bold",
     marginBottom: 10,
+    color: "#FFFFFF",
   },
 
   resumenTexto: {
     fontSize: 16,
     marginBottom: 5,
+    color: "#FFFFFF",
   },
 });
