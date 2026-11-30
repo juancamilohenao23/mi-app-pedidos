@@ -87,17 +87,18 @@ const styles = StyleSheet.create({
     color: "#FFFFFF",
   },
 
-  card: {
-    backgroundColor: "#fff",
-    padding: 20,
-    borderRadius: 10,
-    width: "100%",
-    alignItems: "center",
-    shadowColor: "#000",
-    shadowOpacity: 0.1,
-    elevation: 3,
-  },
-
+card: {
+  backgroundColor: "#fff",
+  padding: 20,
+  borderRadius: 10,
+  width: "100%",
+  alignItems: "center",
+  shadowColor: "#000",
+  shadowOpacity: 0.1,
+  elevation: 3,
+  borderWidth: 2,
+  borderColor: "#000000",
+},
   nombreProducto: {
     fontSize: 18,
     fontWeight: "600",
@@ -130,13 +131,16 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
   },
 
-  cantidadTexto: {
-    fontSize: 18,
-    fontWeight: "bold",
-    marginHorizontal: 10,
-    color: "#21083D",
-  },
-
+cantidadTexto: {
+  fontSize: 18,
+  fontWeight: "bold",
+  marginHorizontal: 10,
+  color: "#FFFFFF",
+  backgroundColor: "#000000",
+  paddingHorizontal: 12,
+  paddingVertical: 5,
+  borderRadius: 5,
+},
   // Estilos del resumen - Paso 2.3
   resumenCard: {
     marginTop: 20,
